@@ -5,6 +5,10 @@
 **Date :** 5 octobre 2026
  
 **Contexte :** Administration réseaux - laboratoire Proxmox / pfSense
+
+**Utilisation de l'IA générative pour la rédaction du wiki**
+
+**Aucune IA générative n'a été utilisée pour résoudre le TP**
  
 ## 1. Introduction
  
